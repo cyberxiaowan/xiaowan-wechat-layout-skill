@@ -166,3 +166,9 @@ AI呀与私人素材不随包分发，替换为使用者自己的 IP／署名。
 ## 首次个人配置
 
 提供文章和素材后，可选择首屏、栏目名称、自己的IP、个人介绍和配色。已确认配置保存在工作目录 `.wechat-layout/profile.json`，不进入公开Skill包。后续直接沿用；两种首屏共用配置。图文按阅读需要安排，资料来源按文章实际情况显示，转载保留原作者署名。
+
+## 小晚的其他开源 Skill
+
+- **[human-digest](https://github.com/cyberxiaowan/human-digest)**（MIT 开源）— 把又长又散的播客、深度访谈、多人 Space 和干货群聊，洗成清晰有逻辑、人味更重的阅读笔记与实用素材（支持一行安装，也带网页端免安装直用版）。
+- **[cyber-xiaowan（赛博小晚 3.0）](https://github.com/cyberxiaowan/cyber-xiaowan)** — 装进 Personal Agent 的外挂思考主脑，帮 AI 对齐前提、判断内容与商业取舍。
+- 更多开源工具与文章见个人官网：[xiaowanbuzai.com/lab](https://xiaowanbuzai.com/lab)
