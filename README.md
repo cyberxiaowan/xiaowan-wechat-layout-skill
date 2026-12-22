@@ -2,6 +2,8 @@
 
 仓库地址：https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill
 
+作者主页：[xiaowanbuzai.com](https://xiaowanbuzai.com/?utm_source=github&utm_medium=readme&utm_campaign=wechat-layout) · [Wan Studio 课程与咨询](https://xiaowanbuzai.com/studio?utm_source=github&utm_medium=readme&utm_campaign=wechat-layout) · [实验室更多开源工具](https://xiaowanbuzai.com/lab?utm_source=github&utm_medium=readme&utm_campaign=wechat-layout) · [群友星图](https://xiaowanbuzai.com/friends?utm_source=github&utm_medium=readme&utm_campaign=wechat-layout)
+
 这是 @小晚不在 在实际制作公众号长文时，基于多年内容工作、多轮截图反馈、手机端修改和真实发布复盘沉淀出的公开 Skill。
 
 它建立在甲木 × 摸鱼小李制作的
